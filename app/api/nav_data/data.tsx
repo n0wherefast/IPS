@@ -17,7 +17,7 @@ export const dataLink = [
     },
     {
     "id":2,
-    "name":"Menu",
+    "name":"Pizza Menu",
     "path":"../pages/menu",
     "delay":0.6
     },
